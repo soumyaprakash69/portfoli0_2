@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0d0d0d;
+    color: #00ff00;
+    font-family: 'Courier New', Courier, monospace;
+  }
+  
+  .hacker-portfolio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    min-height: 100vh;
+  }
+  
+  .terminal-container {
+    max-width: 900px;
+    width: 100%;
+    border: 2px solid #006400;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 1.5rem;
+  }
+  
+  .terminal-window {
+    border: 1px solid #004d00;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    box-shadow: 0 0 5px rgba(0, 255, 0, 0.3);
+  }
+  
+  .terminal-header {
+    color: #00ff00;
+    font-size: 1.2rem;
+    border-bottom: 1px dashed #004d00;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .name {
+    font-size: 3rem;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px #00ff00;
+    margin-bottom: 0.5rem;
+  }
+  
+  .tagline {
+    font-size: 1rem;
+    color: #88ff88;
+    margin-bottom: 1rem;
+  }
+  
+  .roles span {
+    font-size: 1.5rem;
+    color: #00ff00;
+  }
+  
+  a {
+    color: #00ff00;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+    color: #00ee00;
+  }
+  
+  ul {
+    list-style-type: none;
+    padding-left: 1rem;
+  }
+  
+  .skill-category .category-title {
+    color: #00ff00;
+    font-weight: bold;
+  }
